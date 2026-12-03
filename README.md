@@ -1,6 +1,3 @@
-キャリアの大部分で、Java／Springを中心としたWebアプリケーション開発に携わり、テックリード／フルスタックとして、技術選定・レビュー・メンバー支援まで経験してきた。  
-リーダーを支える「2番手」として、開発や品質・プロセス改善まわりを担当することが多かった。
-
 ## 主な取り組み
 
 - 設計・実装：Java / Spring Boot でのWeb API設計、認証、DBアクセス、非同期処理、外部連携
@@ -9,21 +6,8 @@
 
 ## 公開リポジトリ
 
-### playground — 設計・実装を学ぶための個人学習リポジトリ
-Java 21 / Spring Boot 3.4.7。Spring Security・JWT、Spring Data JDBC / MyBatis、
-PostgreSQL、Kafka、非同期処理、外部連携、設計パターンを題材に実装と検証を進めている。
-application / infrastructure / presentation の層分け、ArchUnit によるアーキテクチャテスト、
-JaCoCo、pre-commit（Spotless＋テスト）、GitHub Actions（整形・ビルド・テスト・秘密情報スキャン）。
+- **playground** — Java 21 / Spring Boot の個人学習リポジトリ。層分け、ArchUnit、JaCoCo、pre-commit、GitHub Actionsまで一通り仕組み化している
+- **file-tree** — 納品物やディレクトリの整頓をサポートするJava Swingのデスクトップアプリ
+- **aiddra** — AIエージェントを役割ごとに運用し、ファイルを介して引き継ぐためのワークフロー定義。詳細はaiddraのREADME冒頭に記載
 
-### file-tree — 納品物やディレクトリの整頓をサポートするJavaデスクトップアプリ
-Java Swing の実用アプリ。JUnit / Mockito、CI（Xvfb含む）、カバレッジ可視化、
-例外・ログ・制約事項の整理、PlantUMLの処理フロー／シーケンス図までREADMEに記載。
-
-### aiddra — ループエンジニアリングのスターターリポジトリ
-新規プロジェクトでAIエージェントを役割ごとに運用し、ファイルを介して作業結果を引き継ぐための
-ワークフロー定義。実行バックエンド中立のルール・成果物・プロンプトを提供する。
-詳細はaiddraのREADME冒頭に記載。
-
-## 注意
-
-- 公開リポジトリは個人の学習・検証用である。実務の非公開リポジトリは含まない。
+※ 公開リポジトリは個人の学習・検証用である。実務の非公開リポジトリは含まない。
